@@ -1,0 +1,87 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: radial-gradient(circle at top, rgb(72, 37, 72), rgb(52, 24, 52));
+    color: rgba(255, 255, 255, 0.95);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+#head {
+    background-color: rgb(52, 24, 52);
+    text-align: center;
+    padding: 45px;
+}
+#head h1 {
+    font-size: 46px;
+    letter-spacing: 1.8px;
+    margin: 0;
+}
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 0;
+}
+.card {
+    background-color: rgb(72, 37, 72);
+    padding: 35px;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    border-left: 6px solid rgb(236, 110, 236);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.55);
+}
+
+.profile {
+    display: block;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    margin: 25px auto;
+    object-fit: cover;
+    border: 5px solid rgba(255, 255, 255, 0.55);
+}
+.card p {
+    font-size: 25px;
+    line-height: 1.8;
+}
+.skills-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.skills-list li {
+    font-size: 20px;
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 25px;
+}
+#contact p {
+    font-size: 25px;
+    margin: 10px 0;
+}
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 23px;
+}
+footer a {
+    text-decoration: none;
+    margin: 0 14px;
+    font-size: 19px;
+}
